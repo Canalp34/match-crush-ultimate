@@ -1,0 +1,14 @@
+{
+  "name": "match-crush-ultimate",
+  "version": "2.0.0",
+  "description": "Match Crush Ultimate - Full Stack Game",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm start",
+    "dev:frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

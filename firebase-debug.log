@@ -1,0 +1,39 @@
+[debug] [2025-10-17T11:28:27.440Z] ----------------------------------------------------------------------
+[debug] [2025-10-17T11:28:27.446Z] Command:       /usr/local/Cellar/node/24.4.1/bin/node /usr/local/bin/firebase projects:create match-crush-ultimate
+[debug] [2025-10-17T11:28:27.447Z] CLI Version:   14.20.0
+[debug] [2025-10-17T11:28:27.447Z] Platform:      darwin
+[debug] [2025-10-17T11:28:27.447Z] Node Version:  v24.4.1
+[debug] [2025-10-17T11:28:27.448Z] Time:          Fri Oct 17 2025 13:28:27 GMT+0200 (Central European Summer Time)
+[debug] [2025-10-17T11:28:27.448Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-10-17T11:28:27.460Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-17T11:28:27.460Z] > authorizing via signed-in user (treuepay@gmail.com)
+[debug] [2025-10-17T11:28:35.375Z] Checked if tokens are valid: true, expires at: 1760703945730
+[debug] [2025-10-17T11:28:35.376Z] Checked if tokens are valid: true, expires at: 1760703945730
+[debug] [2025-10-17T11:28:35.379Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-10-17T11:28:35.379Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"match-crush-ultimate","name":"firebase init firestore"}
+[debug] [2025-10-17T11:28:35.890Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 200
+[debug] [2025-10-17T11:28:35.890Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"name":"operations/create_project.global.8627794552157498594"}
+[debug] [2025-10-17T11:28:35.891Z] Checked if tokens are valid: true, expires at: 1760703945730
+[debug] [2025-10-17T11:28:35.891Z] Checked if tokens are valid: true, expires at: 1760703945730
+[debug] [2025-10-17T11:28:35.892Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.8627794552157498594 [none]
+[debug] [2025-10-17T11:28:36.615Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.8627794552157498594 200
+[debug] [2025-10-17T11:28:36.616Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.8627794552157498594 {"name":"operations/create_project.global.8627794552157498594"}
+[debug] [2025-10-17T11:28:37.117Z] [Project Creation Poller] Retrying task index 0
+[debug] [2025-10-17T11:28:37.118Z] Checked if tokens are valid: true, expires at: 1760703945730
+[debug] [2025-10-17T11:28:37.118Z] Checked if tokens are valid: true, expires at: 1760703945730
+[debug] [2025-10-17T11:28:37.118Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.8627794552157498594 [none]
+[debug] [2025-10-17T11:28:37.349Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.8627794552157498594 200
+[debug] [2025-10-17T11:28:37.350Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.8627794552157498594 {"name":"operations/create_project.global.8627794552157498594","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","gettable":true,"ready":true},"done":true,"response":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.Project","projectNumber":"953078917253","projectId":"match-crush-ultimate","lifecycleState":"ACTIVE","name":"firebase init firestore","createTime":"2025-10-17T11:28:36.933853Z"}}
+[debug] [2025-10-17T11:28:37.352Z] Checked if tokens are valid: true, expires at: 1760703945730
+[debug] [2025-10-17T11:28:37.352Z] Checked if tokens are valid: true, expires at: 1760703945730
+[debug] [2025-10-17T11:28:37.352Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/match-crush-ultimate:addFirebase [none]
+[debug] [2025-10-17T11:28:38.524Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/match-crush-ultimate:addFirebase 403
+[debug] [2025-10-17T11:28:38.525Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/match-crush-ultimate:addFirebase {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2025-10-17T11:28:38.527Z] Request to https://firebase.googleapis.com/v1beta1/projects/match-crush-ultimate:addFirebase had HTTP Error: 403, The caller does not have permission
+[debug] [2025-10-17T11:28:38.671Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/match-crush-ultimate:addFirebase had HTTP Error: 403, The caller does not have permission
+    at responseToError (/usr/local/lib/node_modules/firebase-tools/lib/responseToError.js:53:12)
+    at RetryOperation._fn (/usr/local/lib/node_modules/firebase-tools/lib/apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to add Firebase to Google Cloud Platform project. See firebase-debug.log for more info.
