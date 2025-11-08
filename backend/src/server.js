@@ -51,7 +51,20 @@ app.post('/api/auth/login', async (req, res) => {
 app.post('/api/auth/signup', async (req, res) => {
   try {
     const { email, password, username } = req.body;
-    
+
+    // Validation
+    if (!email || !password || !username) {
+      return res.status(400).json({ error: 'All fields required' });
+    }
+
+    if (password.length < 6) {
+      return res.status(400).json({ error: 'Password must be at least 6 characters' });
+    }
+
+    if (username.length < 3) {
+      return res.status(400).json({ error: 'Username too short' });
+    }
+
     res.json({
       success: true,
       userId: 'user' + Date.now(),
